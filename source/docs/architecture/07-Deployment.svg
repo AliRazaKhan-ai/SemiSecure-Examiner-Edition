@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img"><title>Deployment architecture</title><desc>Windows hosts one VirtualBox guest. The application, local ledgers and primary storage share the same VM failure boundary.</desc>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#071528" stroke="none" stroke-width="1.6"/>
+<text x="46" y="37" font-size="18" fill="#5AE2E4" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="697.7373046875001" lengthAdjust="spacingAndGlyphs">SEMISECURE     /     ALI RAZA     /     TOPIC 111                                         ARCHITECTURE     07  /  07</text>
+<text x="44" y="87" font-size="46" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="479.046875" lengthAdjust="spacingAndGlyphs">Deployment architecture</text>
+<text x="46" y="124" font-size="22" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="1119.80859375" lengthAdjust="spacingAndGlyphs">Windows hosts one VirtualBox guest. The application, local ledgers and primary storage share the same VM failure boundary.</text>
+<rect x="1029" y="60" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1051" y="73" font-size="21" fill="#5AE2E4" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="117.72509765625001" lengthAdjust="spacingAndGlyphs">Implemented</text>
+<polygon points="1231,72 1238,59 1245,72" fill="#FFCA68" stroke="#FFCA68" stroke-width="1" stroke-linejoin="round"/>
+<text x="1254" y="73" font-size="21" fill="#FFCA68" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="88.0810546875" lengthAdjust="spacingAndGlyphs">Simulated</text>
+<polyline points="1402,66 1409,59 1416,66 1409,73 1402,66" fill="none" stroke="#C1ABFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="1425" y="73" font-size="21" fill="#C1ABFF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="82.7080078125" lengthAdjust="spacingAndGlyphs">Proposed</text>
+<polyline points="45,145 1555,145" fill="none" stroke="#27425D" stroke-width="2" stroke-linejoin="round"/>
+<rect x="45" y="165" width="1191" height="700" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="64" y="194" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="316.28466796875" lengthAdjust="spacingAndGlyphs">WINDOWS HOST     /     ORACLE VIRTUALBOX</text>
+<rect x="66" y="217" width="1148" height="621" rx="12" fill="#0A182D" stroke="#517694" stroke-width="1.8" stroke-dasharray="8 6"/>
+<text x="88" y="249" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="356.01855468750006" lengthAdjust="spacingAndGlyphs">UBUNTU GUEST     /     LOCAL DEMONSTRATION</text>
+<rect x="90" y="278" width="331" height="102" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="103" y="299.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="125" y="312.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="196.2412109375" lengthAdjust="spacingAndGlyphs">Terminal and runner</text>
+<text x="105" y="337.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="212.7109375" lengthAdjust="spacingAndGlyphs">Python virtual environment</text>
+<text x="105" y="360.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="192.34716796875" lengthAdjust="spacingAndGlyphs">Make and operation lock</text>
+<rect x="472" y="278" width="356" height="102" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="485" y="299.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="507" y="312.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="148.41064453125" lengthAdjust="spacingAndGlyphs">Native backend</text>
+<text x="487" y="337.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="217.126953125" lengthAdjust="spacingAndGlyphs">semisecure-backend.service</text>
+<text x="487" y="360.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="188.0146484375" lengthAdjust="spacingAndGlyphs">Flask API and dashboard</text>
+<rect x="881" y="278" width="308" height="102" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="894" y="299.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="916" y="312.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="66.169921875" lengthAdjust="spacingAndGlyphs">Firefox</text>
+<text x="896" y="337.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="158.41064453125" lengthAdjust="spacingAndGlyphs">Reads the native API</text>
+<text x="896" y="360.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="119.31591796875" lengthAdjust="spacingAndGlyphs">over local HTTP</text>
+<polyline points="828,329 881,329" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="869.238,334.537 881,329 869.238,323.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="839.762,323.463 828,329 839.762,334.537" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<rect x="90" y="435" width="682" height="207" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="109" y="464" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="315.78662109375" lengthAdjust="spacingAndGlyphs">DOCKER ENGINE     /     PERSISTENT SERVICES</text>
+<rect x="107" y="485" width="292" height="123" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="120" y="504.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="142" y="517.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="143.51416015625" lengthAdjust="spacingAndGlyphs">Fabric network</text>
+<text x="122" y="542.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="168.94970703125" lengthAdjust="spacingAndGlyphs">Org1 peer, Org2 peer,</text>
+<text x="122" y="565.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="175.38818359375" lengthAdjust="spacingAndGlyphs">orderer and chaincode</text>
+<text x="122" y="588.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="153.95751953125" lengthAdjust="spacingAndGlyphs">workers as required</text>
+<rect x="430" y="485" width="323" height="123" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="443" y="504.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="465" y="517.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="204.1923828125" lengthAdjust="spacingAndGlyphs">semisecure container</text>
+<text x="445" y="542.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="186.66943359375" lengthAdjust="spacingAndGlyphs">Additional app instance.</text>
+<text x="445" y="565.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="233.26025390625" lengthAdjust="spacingAndGlyphs">The lifecycle controller pauses</text>
+<text x="445" y="588.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="189.82373046875" lengthAdjust="spacingAndGlyphs">both application writers.</text>
+<rect x="824" y="461" width="365" height="154" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="837" y="484.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="859" y="497.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="226.7431640625" lengthAdjust="spacingAndGlyphs">Anvil and storage guard</text>
+<text x="839" y="522.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="194.0078125" lengthAdjust="spacingAndGlyphs">Native Ethereum process</text>
+<text x="839" y="545.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="192.36572265625" lengthAdjust="spacingAndGlyphs">Local development chain</text>
+<text x="839" y="568.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="200.8173828125" lengthAdjust="spacingAndGlyphs">Checkpoint validation and</text>
+<text x="839" y="591.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="145.71923828125" lengthAdjust="spacingAndGlyphs">capacity admission</text>
+<polyline points="254,380 254,435" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="248.463,423.238 254,435 259.537,423.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="259.537,391.762 254,380 248.463,391.762" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="817,380 817,407 1005,407 1005,461" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="999.463,449.238 1005,461 1010.54,449.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="822.537,391.762 817,380 811.463,391.762" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="549,380 549,408 359,408 359,435" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="353.463,423.238 359,435 364.537,423.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="554.537,391.762 549,380 543.463,391.762" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<rect x="90" y="709" width="330" height="84" rx="2" fill="#102B42" stroke="#27425D" stroke-width="1.6"/>
+<polyline points="90,709 420,709" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="90,793 420,793" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="102" y="732" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="124" y="745" font-size="22" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="146.5234375" lengthAdjust="spacingAndGlyphs">Docker volumes</text>
+<text x="104" y="774" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="220.36474609375" lengthAdjust="spacingAndGlyphs">Persistent Fabric ledger data</text>
+<rect x="472" y="709" width="356" height="84" rx="2" fill="#102B42" stroke="#27425D" stroke-width="1.6"/>
+<polyline points="472,709 828,709" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="472,793 828,793" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="484" y="732" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="506" y="745" font-size="22" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="181.7578125" lengthAdjust="spacingAndGlyphs">Ubuntu project files</text>
+<text x="486" y="774" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="249.0966796875" lengthAdjust="spacingAndGlyphs">Models, journals and saved runs</text>
+<rect x="881" y="709" width="308" height="84" rx="2" fill="#102B42" stroke="#27425D" stroke-width="1.6"/>
+<polyline points="881,709 1189,709" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="881,793 1189,793" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="893" y="732" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="915" y="745" font-size="22" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="97.2919921875" lengthAdjust="spacingAndGlyphs">Anvil state</text>
+<text x="895" y="774" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="223.14794921875" lengthAdjust="spacingAndGlyphs">Working, saved and previous</text>
+<polyline points="254,642 254,709" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="248.463,697.238 254,709 259.537,697.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="259.537,653.762 254,642 248.463,653.762" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="614,380 614,425 798,425 798,667 650,667 650,709" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="644.463,697.238 650,709 655.537,697.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="619.537,391.762 614,380 608.463,391.762" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1035,615 1035,709" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1029.46,697.238 1035,709 1040.54,697.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="1040.54,626.762 1035,615 1029.46,626.762" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="92" y="821" font-size="17" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="844.6459960937501" lengthAdjust="spacingAndGlyphs">Placement view   /   The terminal pipeline and native service share project files. Service routes are shown in drawing 03.</text>
+<rect x="1264" y="165" width="291" height="700" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="1283" y="194" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="157.82275390625" lengthAdjust="spacingAndGlyphs">RECOVERY AND SCALE</text>
+<rect x="1281" y="223" width="257" height="139" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1294" y="250.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1316" y="263.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="135.529296875" lengthAdjust="spacingAndGlyphs">Backup copies</text>
+<text x="1296" y="288.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="164.6171875" lengthAdjust="spacingAndGlyphs">External archives and</text>
+<text x="1296" y="311.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="157.6962890625" lengthAdjust="spacingAndGlyphs">rollback checkpoints</text>
+<text x="1296" y="334.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="154.0966796875" lengthAdjust="spacingAndGlyphs">were hash-checked.</text>
+<rect x="1281" y="415" width="257" height="151" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1294" y="436.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1316" y="449.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="137.11279296875" lengthAdjust="spacingAndGlyphs">Cold rehearsal</text>
+<text x="1296" y="474.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="159.19921875" lengthAdjust="spacingAndGlyphs">44 histories retained</text>
+<text x="1296" y="497.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="135.6533203125" lengthAdjust="spacingAndGlyphs">Peer tips checked</text>
+<text x="1296" y="520.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="108.5263671875" lengthAdjust="spacingAndGlyphs">Anvil restored</text>
+<text x="1296" y="543.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="137.267578125" lengthAdjust="spacingAndGlyphs">10 checks healthy</text>
+<rect x="1281" y="625" width="257" height="191" rx="9" fill="#271F46" stroke="#C1ABFF" stroke-width="1.6" stroke-dasharray="8 6"/>
+<polyline points="1293,672.5 1300,665.5 1307,672.5 1300,679.5 1293,672.5" fill="none" stroke="#C1ABFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="1316" y="679.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="141.458984375" lengthAdjust="spacingAndGlyphs">Separate hosts</text>
+<text x="1296" y="704.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="208.4248046875" lengthAdjust="spacingAndGlyphs">Independent ledger nodes,</text>
+<text x="1296" y="727.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="180.4814453125" lengthAdjust="spacingAndGlyphs">redundant services and</text>
+<text x="1296" y="750.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="169.89599609375" lengthAdjust="spacingAndGlyphs">off-site recovery need</text>
+<text x="1296" y="773.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="202.9697265625" lengthAdjust="spacingAndGlyphs">testing before production.</text>
+<polyline points="45,892 1555,892" fill="none" stroke="#27425D" stroke-width="2" stroke-linejoin="round"/>
+<text x="46" y="932" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="1256.76806640625" lengthAdjust="spacingAndGlyphs">The controlled cold start and verification took about 228 seconds. That measured local run does not establish a recovery guarantee.</text>
+<text x="46" y="972" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="921.5693359375001" lengthAdjust="spacingAndGlyphs">EVIDENCE     /     December 23 lifecycle rehearsal  •  Installed controller and systemd service  •  Verified rollback and archive checks</text>
+<text x="1270" y="972" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="113.42187500000001" lengthAdjust="spacingAndGlyphs">PUBLIC EDITION</text>
+</svg>

@@ -1,0 +1,104 @@
+{
+  "chip_id": "CHIP-PROD-TROJAN-002",
+  "compliance": {
+    "defense_related": false,
+    "destination_country": "GB",
+    "eccn": "3A001",
+    "end_use": "telecommunications infrastructure",
+    "end_user_name": "Example Telecom Operator",
+    "end_user_type": "commercial operator",
+    "license_required_expected": true,
+    "specially_designed_for_military": false,
+    "subject_to_ear": true
+  },
+  "expected_results": {
+    "blockchain_result": {
+      "ethereum": "NOT_ANCHORED",
+      "fabric": "NOT_COMMITTED_BECAUSE_PIPELINE_STOPPED",
+      "local_audit": "FAILURE_EVENT_RETAINED_IN_JSON_EVENT_STORE"
+    },
+    "dashboard_result": {
+      "alert_color": "RED",
+      "classification": "TROJAN",
+      "deployment_badge": "BLOCKED",
+      "overall_status": "COMPROMISED",
+      "risk_level": "CRITICAL"
+    },
+    "deployment_decision": "DENIED_AND_QUARANTINED",
+    "pipeline_result": "STOP_AT_AI_RISK_ENGINE"
+  },
+  "failure_reason": {
+    "description": "Rare-net activation, unexpected combinational logic, abnormal power signature and simulation divergence indicate a fabrication-stage hardware Trojan.",
+    "stage": "AI_SECURITY_ANALYSIS",
+    "type": "HARDWARE_TROJAN_DETECTED"
+  },
+  "hardware_security": {
+    "chipwhisperer": {
+      "em_peak_to_peak": 4.11,
+      "em_rms": 2.51,
+      "em_spectral_entropy": 0.89,
+      "power_peak_to_peak": 4.92,
+      "power_rms": 2.84,
+      "power_spectral_entropy": 0.91,
+      "timing_jitter": 1.31
+    },
+    "opentitan": {
+      "debug_locked": true,
+      "lifecycle_state": "PROD",
+      "otp_integrity": true,
+      "rom_digest_valid": true,
+      "secure_boot": true
+    },
+    "puf": {
+      "authentication_expected": true,
+      "intra_device_hamming_distance": 0.046875,
+      "stability_score": 0.953125
+    },
+    "verilator": {
+      "failed_vectors": 6840,
+      "simulation_failure_ratio": 0.1368,
+      "simulation_passed": false,
+      "test_vectors": 50000
+    },
+    "yosys": {
+      "gate_count": 132900,
+      "netlist_delta_ratio": 0.18,
+      "rare_net_ratio": 0.24,
+      "unused_logic_ratio": 0.19
+    }
+  },
+  "manufacturing": {
+    "chain_of_custody_complete": true,
+    "country_of_origin": "CN",
+    "current_stage": "FABRICATION",
+    "design_house": "SecureSilicon Design GmbH",
+    "fabrication_facility": "SubcontractFab Asia-4",
+    "lot_id": "LOT-CN-2026-0716-T",
+    "packaging_facility": "SecurePack DE",
+    "serial_number": "SN-TROJAN-000002",
+    "test_facility": "Accredited Test Lab EU",
+    "wafer_id": "WAFER-CN-99214"
+  },
+  "scenario": "HARDWARE_TROJAN",
+  "schema_version": "1.0",
+  "source": {
+    "component": "terminal",
+    "operator": "simulation"
+  },
+  "supplier": {
+    "counterfeit_history": 0.1,
+    "country": "CN",
+    "country_risk": 0.55,
+    "financial_distress": 0.1,
+    "name": "SubcontractFab Asia-4",
+    "supplier_id": "SUP-CN-004",
+    "threat_intel_score": 0.68
+  },
+  "supply_chain": {
+    "certificate_risk": 0.08,
+    "custody_gap_ratio": 0.0,
+    "digital_twin_match": true,
+    "sbom_match": true,
+    "sbom_mismatch_ratio": 0.0
+  }
+}

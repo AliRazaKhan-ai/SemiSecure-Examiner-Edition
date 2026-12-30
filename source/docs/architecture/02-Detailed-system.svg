@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img"><title>Detailed system architecture</title><desc>Software modules are grouped by responsibility. Amber inputs represent simulated evidence processed by real software.</desc>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#071528" stroke="none" stroke-width="1.6"/>
+<text x="46" y="37" font-size="18" fill="#5AE2E4" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="697.7373046875001" lengthAdjust="spacingAndGlyphs">SEMISECURE     /     ALI RAZA     /     TOPIC 111                                         ARCHITECTURE     02  /  07</text>
+<text x="44" y="87" font-size="46" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="549.84375" lengthAdjust="spacingAndGlyphs">Detailed system architecture</text>
+<text x="46" y="124" font-size="22" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="1081.4697265625" lengthAdjust="spacingAndGlyphs">Software modules are grouped by responsibility. Amber inputs represent simulated evidence processed by real software.</text>
+<rect x="1029" y="60" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1051" y="73" font-size="21" fill="#5AE2E4" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="117.72509765625001" lengthAdjust="spacingAndGlyphs">Implemented</text>
+<polygon points="1231,72 1238,59 1245,72" fill="#FFCA68" stroke="#FFCA68" stroke-width="1" stroke-linejoin="round"/>
+<text x="1254" y="73" font-size="21" fill="#FFCA68" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="88.0810546875" lengthAdjust="spacingAndGlyphs">Simulated</text>
+<polyline points="1402,66 1409,59 1416,66 1409,73 1402,66" fill="none" stroke="#C1ABFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="1425" y="73" font-size="21" fill="#C1ABFF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="82.7080078125" lengthAdjust="spacingAndGlyphs">Proposed</text>
+<polyline points="45,145 1555,145" fill="none" stroke="#27425D" stroke-width="2" stroke-linejoin="round"/>
+<rect x="45" y="170" width="317" height="571" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="64" y="199" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="143.54541015625" lengthAdjust="spacingAndGlyphs">A   /   ENTRY POINTS</text>
+<rect x="402" y="170" width="374" height="571" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="421" y="199" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="198.33886718750003" lengthAdjust="spacingAndGlyphs">B   /   IDENTITY AND DESIGN</text>
+<rect x="816" y="170" width="342" height="571" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="835" y="199" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="189.94677734375" lengthAdjust="spacingAndGlyphs">C   /   MODELS AND POLICY</text>
+<rect x="1198" y="170" width="357" height="571" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="1217" y="199" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="186.09521484375" lengthAdjust="spacingAndGlyphs">D   /   TRUST AND OUTPUT</text>
+<rect x="62" y="219" width="283" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="75" y="237.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="97" y="250.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="194.41064453125" lengthAdjust="spacingAndGlyphs">Make and controller</text>
+<text x="77" y="275.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="124.6689453125" lengthAdjust="spacingAndGlyphs">semi_control.py</text>
+<text x="77" y="298.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="191.78125" lengthAdjust="spacingAndGlyphs">Lock and capacity checks</text>
+<rect x="62" y="346" width="283" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="75" y="364.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="97" y="377.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="127.30859375" lengthAdjust="spacingAndGlyphs">Demo runner</text>
+<text x="77" y="402.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="126.97900390625" lengthAdjust="spacingAndGlyphs">Select chip JSON</text>
+<text x="77" y="425.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="200.5947265625" lengthAdjust="spacingAndGlyphs">and prepare the Flask app</text>
+<rect x="62" y="473" width="283" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="75" y="491.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="97" y="504.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="178.654296875" lengthAdjust="spacingAndGlyphs">Integration service</text>
+<text x="77" y="529.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="135.4677734375" lengthAdjust="spacingAndGlyphs">Validate manifest</text>
+<text x="77" y="552.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="155.40478515625" lengthAdjust="spacingAndGlyphs">and create a scan ID</text>
+<rect x="62" y="600" width="283" height="97" rx="9" fill="#352B21" stroke="#FFCA68" stroke-width="1.6"/>
+<polygon points="74,630.5 81,617.5 88,630.5" fill="#FFCA68" stroke="#FFCA68" stroke-width="1" stroke-linejoin="round"/>
+<text x="97" y="631.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="163.15625" lengthAdjust="spacingAndGlyphs">Evidence fixtures</text>
+<text x="77" y="656.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="206.78271484375" lengthAdjust="spacingAndGlyphs">PUF responses, attestation</text>
+<text x="77" y="679.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="140.17138671875" lengthAdjust="spacingAndGlyphs">and trace samples</text>
+<rect x="419" y="219" width="340" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="432" y="237.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="454" y="250.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="118.13330078125" lengthAdjust="spacingAndGlyphs">PUF adapter</text>
+<text x="434" y="275.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="193.94287109375" lengthAdjust="spacingAndGlyphs">Check enrolled reference</text>
+<text x="434" y="298.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="238.01953125" lengthAdjust="spacingAndGlyphs">against the challenge response</text>
+<rect x="419" y="346" width="340" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="432" y="364.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="454" y="377.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="204.84375" lengthAdjust="spacingAndGlyphs">OpenTitan and traces</text>
+<text x="434" y="402.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="197.52392578125" lengthAdjust="spacingAndGlyphs">Check device identity and</text>
+<text x="434" y="425.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="224.5302734375" lengthAdjust="spacingAndGlyphs">ChipWhisperer-style samples</text>
+<rect x="419" y="473" width="340" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="432" y="491.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="454" y="504.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="184.5166015625" lengthAdjust="spacingAndGlyphs">Yosys and Verilator</text>
+<text x="434" y="529.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="196.41064453125" lengthAdjust="spacingAndGlyphs">Inspect RTL structure and</text>
+<text x="434" y="552.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="229.95751953125" lengthAdjust="spacingAndGlyphs">simulate testbench behaviour</text>
+<rect x="419" y="600" width="340" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="432" y="618.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="454" y="631.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="213.68212890625" lengthAdjust="spacingAndGlyphs">SBOM and digital twin</text>
+<text x="434" y="656.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="222.0625" lengthAdjust="spacingAndGlyphs">Compare component digests</text>
+<text x="434" y="679.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="222.23876953125" lengthAdjust="spacingAndGlyphs">and expected device identity</text>
+<rect x="833" y="219" width="308" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="846" y="237.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="868" y="250.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="176.36328125" lengthAdjust="spacingAndGlyphs">Feature extraction</text>
+<text x="848" y="275.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="208.65673828125" lengthAdjust="spacingAndGlyphs">Prepare model inputs from</text>
+<text x="848" y="298.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="207.61767578125" lengthAdjust="spacingAndGlyphs">eligible hardware evidence</text>
+<rect x="833" y="346" width="308" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="846" y="364.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="868" y="377.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="157.3837890625" lengthAdjust="spacingAndGlyphs">Model inference</text>
+<text x="848" y="402.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="161.7783203125" lengthAdjust="spacingAndGlyphs">TensorFlow CNN and</text>
+<text x="848" y="425.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="186.26123046875" lengthAdjust="spacingAndGlyphs">PyTorch anomaly model</text>
+<rect x="833" y="473" width="308" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="846" y="491.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="868" y="504.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="103.1630859375" lengthAdjust="spacingAndGlyphs">Risk fusion</text>
+<text x="848" y="529.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="173.90380859375" lengthAdjust="spacingAndGlyphs">scikit-learn risk model,</text>
+<text x="848" y="552.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="202.06982421875" lengthAdjust="spacingAndGlyphs">policy thresholds and drift</text>
+<rect x="833" y="600" width="308" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="846" y="618.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="868" y="631.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="183.65185546875" lengthAdjust="spacingAndGlyphs">Compliance service</text>
+<text x="848" y="656.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="222.99951171875" lengthAdjust="spacingAndGlyphs">Supplier factors, export rules</text>
+<text x="848" y="679.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="134.08544921875" lengthAdjust="spacingAndGlyphs">and intended use</text>
+<rect x="1215" y="219" width="323" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1228" y="237.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1250" y="250.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="193.89404296875" lengthAdjust="spacingAndGlyphs">Decision and history</text>
+<text x="1230" y="275.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="192.73681640625" lengthAdjust="spacingAndGlyphs">Save the verdict, reasons</text>
+<text x="1230" y="298.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="193.33056640625" lengthAdjust="spacingAndGlyphs">and last completed stage</text>
+<rect x="1215" y="346" width="323" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1228" y="364.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1250" y="377.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="111.23779296875" lengthAdjust="spacingAndGlyphs">Verification</text>
+<text x="1230" y="402.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="177.57763671875" lengthAdjust="spacingAndGlyphs">Check receipts and any</text>
+<text x="1230" y="425.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="211.69970703125" lengthAdjust="spacingAndGlyphs">incoming provenance claim</text>
+<rect x="1215" y="473" width="323" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1228" y="491.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1250" y="504.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="131.49755859375" lengthAdjust="spacingAndGlyphs">Ledger clients</text>
+<text x="1230" y="529.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="189.740234375" lengthAdjust="spacingAndGlyphs">Fabric Go chaincode and</text>
+<text x="1230" y="552.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="203.173828125" lengthAdjust="spacingAndGlyphs">Ethereum anchor contract</text>
+<rect x="1215" y="600" width="323" height="97" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1228" y="618.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1250" y="631.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="174.296875" lengthAdjust="spacingAndGlyphs">Recording request</text>
+<text x="1230" y="656.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="179.38671875" lengthAdjust="spacingAndGlyphs">Pass evidence from the</text>
+<text x="1230" y="679.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="134.0947265625" lengthAdjust="spacingAndGlyphs">compliance stage</text>
+<polyline points="204,316 204,346" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="198.463,334.238 204,346 209.537,334.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="204,443 204,473" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="198.463,461.238 204,473 209.537,461.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="589,316 589,346" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="583.463,334.238 589,346 594.537,334.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="589,443 589,473" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="583.463,461.238 589,473 594.537,461.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="589,570 589,600" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="583.463,588.238 589,600 594.537,588.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="987,316 987,346" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="981.463,334.238 987,346 992.537,334.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="987,443 987,473" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="981.463,461.238 987,473 992.537,461.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="987,570 987,600" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="981.463,588.238 987,600 992.537,588.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1376,346 1376,316" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1381.54,327.762 1376,316 1370.46,327.762" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1376,473 1376,443" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1381.54,454.762 1376,443 1370.46,454.762" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1376,600 1376,570" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1381.54,581.762 1376,570 1370.46,581.762" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="345,522 381,522 381,267 419,267" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="407.238,272.537 419,267 407.238,261.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="759,649 794,649 794,267 833,267" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="821.238,272.537 833,267 821.238,261.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1141,649 1215,649" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1203.24,654.537 1215,649 1203.24,643.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="204,600 204,570" fill="none" stroke="#FFCA68" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="209.537,581.762 204,570 198.463,581.762" fill="#FFCA68" stroke="#FFCA68" stroke-width="1" stroke-linejoin="round"/>
+<rect x="45" y="771" width="433" height="93" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="58" y="787.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="80" y="800.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="198.0830078125" lengthAdjust="spacingAndGlyphs">Development checks</text>
+<text x="60" y="825.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="338.0478515625" lengthAdjust="spacingAndGlyphs">EDA integrity and RTL checks run separately</text>
+<text x="60" y="848.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="250.1171875" lengthAdjust="spacingAndGlyphs">from individual chip inspections.</text>
+<rect x="507" y="771" width="511" height="93" rx="9" fill="#352B21" stroke="#FFCA68" stroke-width="1.6"/>
+<polygon points="519,799.5 526,786.5 533,799.5" fill="#FFCA68" stroke="#FFCA68" stroke-width="1" stroke-linejoin="round"/>
+<text x="542" y="800.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="193.837890625" lengthAdjust="spacingAndGlyphs">Simulated follow-up</text>
+<text x="522" y="825.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="433.16845703125" lengthAdjust="spacingAndGlyphs">An operator can rehearse custody and incident handling</text>
+<text x="522" y="848.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="230.00390625" lengthAdjust="spacingAndGlyphs">in a separate lifecycle journal.</text>
+<rect x="1047" y="771" width="508" height="93" rx="9" fill="#271F46" stroke="#C1ABFF" stroke-width="1.6" stroke-dasharray="8 6"/>
+<polyline points="1059,793.5 1066,786.5 1073,793.5 1066,800.5 1059,793.5" fill="none" stroke="#C1ABFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="1082" y="800.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="156.732421875" lengthAdjust="spacingAndGlyphs">Release controls</text>
+<text x="1062" y="825.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="378.78466796875" lengthAdjust="spacingAndGlyphs">Independent artifact signing and approval before</text>
+<text x="1062" y="848.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="398.80517578125" lengthAdjust="spacingAndGlyphs">production rollout would require further validation.</text>
+<polyline points="45,892 1555,892" fill="none" stroke="#27425D" stroke-width="2" stroke-linejoin="round"/>
+<text x="46" y="932" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="1052.80029296875" lengthAdjust="spacingAndGlyphs">Read from intake to checks, models and policy, then up column D. A mandatory failure can end the path early.</text>
+<text x="46" y="972" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="839.1093750000001" lengthAdjust="spacingAndGlyphs">EVIDENCE     /     Chip 001 saved stages  •  Phase 4 identity binding  •  Phase 6 evaluation  •  Phase 8 lifecycle simulation</text>
+<text x="1270" y="972" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="113.42187500000001" lengthAdjust="spacingAndGlyphs">PUBLIC EDITION</text>
+</svg>

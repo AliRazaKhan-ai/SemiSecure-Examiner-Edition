@@ -1,0 +1,205 @@
+# Local review / repair packages
+notification_fix/
+project_review/
+dashboard_error_1_fix/
+
+*.zip
+
+.env.production
+
+cleanup_semisecure_project.sh
+restore_permanent_rejection_routing.sh
+reset_semisecure_dashboard_to_git_head.sh
+# Secrets and environments
+.env
+venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime files
+runtime/*
+!runtime/.gitkeep
+*.log
+
+# Generated compliance outputs
+data/compliance/decisions/
+data/compliance/reports/
+data/compliance/government_audit/
+data/compliance/manual_review/
+data/compliance/signatures/
+
+# Generated blockchain data
+data/blockchain/ethereum_receipts/
+data/blockchain/anvil-state.json
+
+# Generated pipeline runs
+data/integrated_runs/
+data/pipeline_runs/
+data/quarantine/
+
+# Generated event-store data
+data/event_store/
+data/indexes/
+data/snapshots/
+data/audit/
+
+# Local backups
+backups/
+*.before_*
+*.before-*
+*.bak
+*~
+
+# Fabric-generated material
+blockchain/fabric/organizations/
+blockchain/fabric/channels/*.block
+
+# Ethereum build outputs
+blockchain/ethereum/artifacts/
+blockchain/ethereum/receipts/
+
+# Exported audit packages
+reports/exported_audits/
+
+# Local Ethereum deployment outputs
+blockchain/ethereum/deployment/deployment.json
+blockchain/ethereum/deployment/deployment.raw.json
+
+# Local Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Secrets
+.env
+.env.production
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Runtime files
+runtime/*
+!runtime/.gitkeep
+*.log
+*.pid
+*.lock
+
+# Generated platform data
+data/event_store/
+data/indexes/
+data/snapshots/
+data/audit/
+data/archive/
+data/quarantine/
+data/manual_review/
+data/nonce_store/
+data/pipeline_runs/
+data/evidence/
+data/blockchain/
+data/compliance/decisions/
+data/compliance/government_audit/
+
+# Backups and temporary packages
+backups/
+reports/
+project_review/
+dashboard_error_1_fix/
+notification_fix/
+*.zip
+*.tar
+*.tar.gz
+
+# Local inventory files
+project_inventory.txt
+project_inventory.txt.gz
+
+# Private examination documents
+EXAMINER_EXPLANATION_GUIDE.md
+FREQUENTLY_ASKED_VIVA_QUESTIONS.md
+PROJECT_SUMMARY.md
+docs/EXAMINER_EXPLANATION_GUIDE.md
+docs/FREQUENTLY_ASKED_VIVA_QUESTIONS.md
+docs/PROJECT_SUMMARY.md
+
+# Ethereum generated cache
+blockchain/ethereum/cache/
+blockchain/ethereum/artifacts/
+
+# Compiled Hyperledger Fabric chaincode binary
+blockchain/fabric/chaincode/semiconductor_provenance/semiconductor-provenance
+
+# OpenTitan attestation evidence is minted per run. It expires 300 seconds after
+# minting and its monotonic counter cannot be reused, so a committed copy is always
+# stale. Mint before demonstrating: scripts/demo/mint_hardware_evidence.py
+hardware_lab/opentitan/attestation/*.json
+
+# Quarantined repair-bundle installers (Phase 1) - keep the pre-existing ignore intent
+archive/generators/install_dashboard_error_1_fix.sh
+archive/generators/install_notification_fix.sh
+archive/generators/restore_permanent_rejection_routing.sh
+archive/generators/reset_semisecure_dashboard_to_git_head.sh
+
+# PUF and hardware secret material - owner-only on disk, must not be committed
+data/puf/
+data/hardware/
+data/sbom/
+archive/orphaned_sbom/
+
+# Local SemiSecure test evidence
+/semisecure-review
+# Historical review tree and migration copies
+/codex-review
+
+# Local-only runtime and private evidence
+/.anvil-runtime/
+/.semi-control/
+/.env
+/.env.*
+!/.env.example
+/backups/
+/runtime/
+/evidence/
+/reports/
+/archive/
+/data/demo_runs/
+/data/private-recovery-test.json
+/data/digital_twins/
+/data/puf/
+/data/hardware/
+/data/sbom/
+/data/blockchain/
+/data/training/
+/data/integrated_runs/
+/data/compliance/reports/
+/hardware_lab/opentitan/attestation/
+/hardware_lab/chipwhisperer/reference_traces/
+/blockchain/fabric/identities/
+/blockchain/fabric/organizations/
+/blockchain/ethereum/broadcast/
+/deployment/secrets/
+/deployment/certificates/
+**/keystore/
+**/wallet/
+*.pem
+*.p12
+*.pfx
+*.key
+*_sk
+*.joblib
+*.keras
+*.pt
+*.npz
+
+!/requirements.lock

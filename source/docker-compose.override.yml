@@ -1,0 +1,5 @@
+# Source-only build. Requires a separately provisioned local lab.
+services:
+  semisecure:
+    image: semisecure:source-local
+    pull_policy: never

@@ -1,0 +1,10 @@
+{
+  "mode": "SIMULATION_ONLY",
+  "participants": {
+    "demo-manufacturer": "manufacturer",
+    "demo-distributor": "distributor",
+    "demo-grid-operator": "operator",
+    "demo-responder": "responder",
+    "demo-reviewer": "reviewer"
+  }
+}

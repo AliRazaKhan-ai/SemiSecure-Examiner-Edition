@@ -1,0 +1,22 @@
+# CPython 3.12 on Linux x86_64, CPU wheels only. See docs/INSTALL.md.
+flask-socketio>=5.5,<6
+flask>=3.1,<4
+gevent-websocket>=0.10.1,<1
+gevent>=24.2,<26
+gunicorn>=22,<24
+joblib>=1.4,<2
+jsonschema>=4.23,<5
+numpy>=1.26,<3
+pandas>=2.2,<3
+python-dotenv>=1.0,<2
+python-socketio>=5.12,<6
+rapidfuzz>=3.9,<4
+reportlab>=4.2,<5
+requests>=2.32,<3
+scikit-learn>=1.5,<2
+web3>=7.0,<8
+websocket-client>=1.8,<2
+filelock>=3.16,<5
+simple-websocket>=1.1,<2
+tensorflow-cpu==2.21.0
+torch @ https://download-r2.pytorch.org/whl/cpu/torch-2.13.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=4ca4a9394b0c771238a4f73590fdbbc4debad85ed0fa63d026ae1b085da7d6e2

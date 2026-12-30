@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img"><title>Data-flow architecture</title><desc>Arrows identify the information exchanged. Double rules mark persistent stores. Scan and run identifiers connect the records.</desc>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#071528" stroke="none" stroke-width="1.6"/>
+<text x="46" y="37" font-size="18" fill="#5AE2E4" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="697.7373046875001" lengthAdjust="spacingAndGlyphs">SEMISECURE     /     ALI RAZA     /     TOPIC 111                                         ARCHITECTURE     05  /  07</text>
+<text x="44" y="87" font-size="46" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="432.4853515625" lengthAdjust="spacingAndGlyphs">Data-flow architecture</text>
+<text x="46" y="124" font-size="22" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="1124.556640625" lengthAdjust="spacingAndGlyphs">Arrows identify the information exchanged. Double rules mark persistent stores. Scan and run identifiers connect the records.</text>
+<rect x="1029" y="60" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1051" y="73" font-size="21" fill="#5AE2E4" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="117.72509765625001" lengthAdjust="spacingAndGlyphs">Implemented</text>
+<polygon points="1231,72 1238,59 1245,72" fill="#FFCA68" stroke="#FFCA68" stroke-width="1" stroke-linejoin="round"/>
+<text x="1254" y="73" font-size="21" fill="#FFCA68" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="88.0810546875" lengthAdjust="spacingAndGlyphs">Simulated</text>
+<polyline points="1402,66 1409,59 1416,66 1409,73 1402,66" fill="none" stroke="#C1ABFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="1425" y="73" font-size="21" fill="#C1ABFF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="82.7080078125" lengthAdjust="spacingAndGlyphs">Proposed</text>
+<polyline points="45,145 1555,145" fill="none" stroke="#27425D" stroke-width="2" stroke-linejoin="round"/>
+<rect x="45" y="197" width="283" height="104" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="58" y="219.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="80" y="232.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="122.9287109375" lengthAdjust="spacingAndGlyphs">Input bundle</text>
+<text x="60" y="257.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="173.27294921875" lengthAdjust="spacingAndGlyphs">Chip JSON, design files</text>
+<text x="60" y="280.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="201.095703125" lengthAdjust="spacingAndGlyphs">and declared components</text>
+<rect x="45" y="352" width="283" height="103" rx="9" fill="#352B21" stroke="#FFCA68" stroke-width="1.6"/>
+<polygon points="57,385.5 64,372.5 71,385.5" fill="#FFCA68" stroke="#FFCA68" stroke-width="1" stroke-linejoin="round"/>
+<text x="80" y="386.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="146.99560546875" lengthAdjust="spacingAndGlyphs">Device samples</text>
+<text x="60" y="411.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="168.884765625" lengthAdjust="spacingAndGlyphs">PUF responses, traces</text>
+<text x="60" y="434.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="172.4287109375" lengthAdjust="spacingAndGlyphs">and device attestation</text>
+<rect x="436" y="197" width="333" height="104" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="449" y="219.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="471" y="232.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="186.7177734375" lengthAdjust="spacingAndGlyphs">P1   Ingest and bind</text>
+<text x="451" y="257.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="198.572265625" lengthAdjust="spacingAndGlyphs">Assign scan ID and run ID.</text>
+<text x="451" y="280.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="191.80908203125" lengthAdjust="spacingAndGlyphs">Hash the input evidence.</text>
+<rect x="436" y="352" width="333" height="103" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="449" y="373.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="471" y="386.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="121.8505859375" lengthAdjust="spacingAndGlyphs">P2   Evaluate</text>
+<text x="451" y="411.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="232.68505859375" lengthAdjust="spacingAndGlyphs">Identity and hardware results,</text>
+<text x="451" y="434.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="183.31103515625" lengthAdjust="spacingAndGlyphs">features, risk and policy</text>
+<polyline points="328,249 436,249" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="424.238,254.537 436,249 424.238,243.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="366.6103515625" y="235" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="30.779296875000004" lengthAdjust="spacingAndGlyphs">files</text>
+<polyline points="328,403 436,403" fill="none" stroke="#FFCA68" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="424.238,408.537 436,403 424.238,397.463" fill="#FFCA68" stroke="#FFCA68" stroke-width="1" stroke-linejoin="round"/>
+<text x="351.484375" y="389" font-size="18" fill="#FFCA68" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="61.03125000000001" lengthAdjust="spacingAndGlyphs">samples</text>
+<polyline points="602,301 602,352" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="596.463,340.238 602,352 607.537,340.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="645.10693359375" y="333" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="65.78613281250001" lengthAdjust="spacingAndGlyphs">manifest</text>
+<rect x="894" y="197" width="302" height="104" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="907" y="219.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="929" y="232.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="106.5322265625" lengthAdjust="spacingAndGlyphs">P3   Record</text>
+<text x="909" y="257.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="167.02001953125" lengthAdjust="spacingAndGlyphs">Send provenance and</text>
+<text x="909" y="280.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="187.93115234375" lengthAdjust="spacingAndGlyphs">verify ledger references.</text>
+<rect x="1286" y="207" width="269" height="84" rx="2" fill="#102B42" stroke="#27425D" stroke-width="1.6"/>
+<polyline points="1286,207 1555,207" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1286,291 1555,291" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="1298" y="230" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1320" y="243" font-size="22" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="95.1328125" lengthAdjust="spacingAndGlyphs">D1   Fabric</text>
+<text x="1300" y="272" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="200.54833984375" lengthAdjust="spacingAndGlyphs">Record + private evidence</text>
+<rect x="1286" y="361" width="269" height="84" rx="2" fill="#102B42" stroke="#27425D" stroke-width="1.6"/>
+<polyline points="1286,361 1555,361" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1286,445 1555,445" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="1298" y="384" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1320" y="397" font-size="22" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="86.2919921875" lengthAdjust="spacingAndGlyphs">D2   Anvil</text>
+<text x="1300" y="426" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="168.17041015625" lengthAdjust="spacingAndGlyphs">Digest + anchor event</text>
+<polyline points="769,378 828,378 828,249 894,249" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="882.238,254.537 894,249 882.238,243.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="797.513671875" y="223" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="66.97265625000001" lengthAdjust="spacingAndGlyphs">evidence</text>
+<polyline points="1196,249 1286,249" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1274.24,254.537 1286,249 1274.24,243.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="1207.76,243.463 1196,249 1207.76,254.537" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="1216.63671875" y="234" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="48.72656250000001" lengthAdjust="spacingAndGlyphs">record</text>
+<polyline points="1163,301 1163,332 1241,332 1241,403 1286,403" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1274.24,408.537 1286,403 1274.24,397.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="1168.54,312.762 1163,301 1157.46,312.762" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="1292.970703125" y="339" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="120.05859375000001" lengthAdjust="spacingAndGlyphs">anchor / receipt</text>
+<rect x="894" y="352" width="302" height="103" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="907" y="373.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="929" y="386.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="104.76904296875" lengthAdjust="spacingAndGlyphs">P4   Decide</text>
+<text x="909" y="411.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="197.09716796875" lengthAdjust="spacingAndGlyphs">Combine policy, evidence</text>
+<text x="909" y="434.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="152.111328125" lengthAdjust="spacingAndGlyphs">and ledger findings.</text>
+<polyline points="1045,301 1045,352" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1039.46,340.238 1045,352 1050.54,340.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="932.22265625" y="334" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="59.55468750000001" lengthAdjust="spacingAndGlyphs">receipts</text>
+<polyline points="769,423 894,423" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="882.238,428.537 894,423 882.238,417.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="802.38525390625" y="412" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="59.22949218750001" lengthAdjust="spacingAndGlyphs">findings</text>
+<rect x="45" y="534" width="1151" height="185" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="64" y="563" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="500.97705078125006" lengthAdjust="spacingAndGlyphs">D3–D5   /   LOCAL FILE STORAGE     •     UPDATED AS STAGES COMPLETE</text>
+<rect x="66" y="601" width="336" height="84" rx="2" fill="#102B42" stroke="#27425D" stroke-width="1.6"/>
+<polyline points="66,601 402,601" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="66,685 402,685" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="78" y="624" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="100" y="637" font-size="22" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="161.7021484375" lengthAdjust="spacingAndGlyphs">D3   Event journal</text>
+<text x="80" y="666" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="236.126953125" lengthAdjust="spacingAndGlyphs">JSONL events and prior hashes</text>
+<rect x="442" y="601" width="336" height="84" rx="2" fill="#102B42" stroke="#27425D" stroke-width="1.6"/>
+<polyline points="442,601 778,601" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="442,685 778,685" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="454" y="624" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="476" y="637" font-size="22" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="172.3369140625" lengthAdjust="spacingAndGlyphs">D4   Integrated run</text>
+<text x="456" y="666" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="206.736328125" lengthAdjust="spacingAndGlyphs">run.json and stage outputs</text>
+<rect x="818" y="601" width="355" height="84" rx="2" fill="#102B42" stroke="#27425D" stroke-width="1.6"/>
+<polyline points="818,601 1173,601" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="818,685 1173,685" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="830" y="624" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="852" y="637" font-size="22" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="157.82421875" lengthAdjust="spacingAndGlyphs">D5   Read models</text>
+<text x="832" y="666" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="223.546875" lengthAdjust="spacingAndGlyphs">Indexes and saved snapshots</text>
+<polyline points="499,455 499,493 235,493 235,534" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="229.463,522.238 235,534 240.537,522.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="288.154296875" y="482" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="93.69140625000001" lengthAdjust="spacingAndGlyphs">stage events</text>
+<polyline points="1044,455 1044,493 610,493 610,534" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="604.463,522.238 610,534 615.537,522.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="716.046875" y="482" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="203.90625000000003" lengthAdjust="spacingAndGlyphs">outcome, reasons and links</text>
+<rect x="1286" y="579" width="269" height="108" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1299" y="603.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1321" y="616.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="135.7763671875" lengthAdjust="spacingAndGlyphs">P5   Query API</text>
+<text x="1301" y="641.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="143.41845703125" lengthAdjust="spacingAndGlyphs">Look up by scan ID</text>
+<text x="1301" y="664.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="152.927734375" lengthAdjust="spacingAndGlyphs">or acceptance time.</text>
+<polyline points="1196,634 1286,634" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1274.24,639.537 1286,634 1274.24,628.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="1215.1337890625" y="619" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="51.73242187500001" lengthAdjust="spacingAndGlyphs">lookup</text>
+<rect x="1286" y="765" width="269" height="91" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1299" y="792.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1321" y="805.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="66.169921875" lengthAdjust="spacingAndGlyphs">Firefox</text>
+<text x="1301" y="830.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="163.01220703125" lengthAdjust="spacingAndGlyphs">Status, risk and stage</text>
+<polyline points="1420,687 1420,765" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1414.46,753.238 1420,765 1425.54,753.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="1455.751953125" y="733" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="38.49609375000001" lengthAdjust="spacingAndGlyphs">JSON</text>
+<rect x="45" y="765" width="612" height="91" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="58" y="780.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="80" y="793.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="183.13525390625" lengthAdjust="spacingAndGlyphs">Historical readback</text>
+<text x="60" y="818.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="455.294921875" lengthAdjust="spacingAndGlyphs">44 scans and 633 events remained in the unfiltered record.</text>
+<text x="60" y="841.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="436.77734375" lengthAdjust="spacingAndGlyphs">The new exam window returned zero rows after refresh.</text>
+<rect x="703" y="765" width="493" height="91" rx="9" fill="#271F46" stroke="#C1ABFF" stroke-width="1.6" stroke-dasharray="8 6"/>
+<polyline points="715,786.5 722,779.5 729,786.5 722,793.5 715,786.5" fill="none" stroke="#C1ABFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="738" y="793.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="218.0732421875" lengthAdjust="spacingAndGlyphs">Independent retention</text>
+<text x="718" y="818.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="409.8544921875" lengthAdjust="spacingAndGlyphs">A separately administered, immutable evidence copy</text>
+<text x="718" y="841.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="353.0029296875" lengthAdjust="spacingAndGlyphs">would reduce reliance on the local file owner.</text>
+<polyline points="45,892 1555,892" fill="none" stroke="#27425D" stroke-width="2" stroke-linejoin="round"/>
+<text x="46" y="932" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="1271.92919921875" lengthAdjust="spacingAndGlyphs">The recorded event and the decision are different data. Chip 008 has ledger receipts and a manual-review decision for the same scan.</text>
+<text x="46" y="972" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="834.3115234375001" lengthAdjust="spacingAndGlyphs">EVIDENCE     /     Saved Chip 001 API record  •  Phase 5 ledger schema  •  Chip 008 evidence  •  Final history comparison</text>
+<text x="1270" y="972" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="113.42187500000001" lengthAdjust="spacingAndGlyphs">PUBLIC EDITION</text>
+</svg>

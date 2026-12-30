@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "version": "eight-chip-draft-1",
+  "review": {
+    "status": "UNREVIEWED",
+    "reviewer": null,
+    "source": null,
+    "reviewed_at": null,
+    "cases_sha256": null
+  },
+  "limitations": [
+    "Transcribed fixture claims, not independent expectations or human approval.",
+    "Legacy decision terminology is intentionally preserved; a reviewer must resolve semantic mappings and stage/evidence criteria.",
+    "Exact input hashes predate future reminting. Changed inputs must be independently reviewed and repinned before validation.",
+    "These digests describe sanitized templates only. Freshly minted inputs require their own evidence and review."
+  ],
+  "cases": [
+    {
+      "chip_id": "CHIP-PROD-GOOD-001",
+      "fixture": "chip_01_good.json",
+      "source_sha256": "aacefc6cb1baca7cf97ba4624260b2347e875a2e72962e4103eb3d6a2f210a29",
+      "expected": {
+        "deployment_decision": "APPROVED_FOR_CRITICAL_INFRASTRUCTURE"
+      },
+      "rationale": "UNREVIEWED claim from data/chips/chip_01_good.json expected_results; review against REQ-023/024 and PRJ-002.",
+      "fixture_claims": {
+        "blockchain_result": {
+          "ethereum": "ANCHOR_SHA256_ROOT_CONFIRMED",
+          "fabric": "COMMIT_FULL_PROVENANCE_VALID"
+        },
+        "dashboard_result": {
+          "alert_color": "GREEN",
+          "classification": "CLEAN",
+          "overall_status": "VERIFIED",
+          "risk_level": "LOW"
+        },
+        "deployment_decision": "APPROVED_FOR_CRITICAL_INFRASTRUCTURE",
+        "pipeline_result": "PASS_ALL_STAGES"
+      }
+    },
+    {
+      "chip_id": "CHIP-PROD-TROJAN-002",
+      "fixture": "chip_02_trojan.json",
+      "source_sha256": "f4980e2b4799678a1e32bfdebc4e5517e7efe518f596c6713ff4511ebfa2301d",
+      "expected": {
+        "deployment_decision": "DENIED_AND_QUARANTINED"
+      },
+      "rationale": "UNREVIEWED claim from data/chips/chip_02_trojan.json expected_results; review against REQ-023/024 and PRJ-002.",
+      "fixture_claims": {
+        "blockchain_result": {
+          "ethereum": "NOT_ANCHORED",
+          "fabric": "NOT_COMMITTED_BECAUSE_PIPELINE_STOPPED",
+          "local_audit": "FAILURE_EVENT_RETAINED_IN_JSON_EVENT_STORE"
+        },
+        "dashboard_result": {
+          "alert_color": "RED",
+          "classification": "TROJAN",
+          "deployment_badge": "BLOCKED",
+          "overall_status": "COMPROMISED",
+          "risk_level": "CRITICAL"
+        },
+        "deployment_decision": "DENIED_AND_QUARANTINED",
+        "pipeline_result": "STOP_AT_AI_RISK_ENGINE"
+      }
+    },
+    {
+      "chip_id": "CHIP-PROD-PUF-003",
+      "fixture": "chip_03_puf_unstable.json",
+      "source_sha256": "cea2c21f8f6bc4b04b24b4ff45f37ace3cf906b2cea611bdbb14f187b277d9e0",
+      "expected": {
+        "deployment_decision": "HOLD_FOR_RETEST_OR_REJECT"
+      },
+      "rationale": "UNREVIEWED claim from data/chips/chip_03_puf_unstable.json expected_results; review against REQ-023/024 and PRJ-002.",
+      "fixture_claims": {
+        "blockchain_result": {
+          "ethereum": "NOT_ANCHORED",
+          "fabric": "NOT_COMMITTED_BECAUSE_IDENTITY_NOT_ESTABLISHED",
+          "local_audit": "PUF_FAILURE_RETAINED_IN_JSON_EVENT_STORE"
+        },
+        "dashboard_result": {
+          "alert_color": "AMBER",
+          "classification": "IDENTITY_UNRELIABLE",
+          "deployment_badge": "MANUAL_REVIEW",
+          "overall_status": "AUTHENTICATION_FAILED",
+          "risk_level": "HIGH"
+        },
+        "deployment_decision": "HOLD_FOR_RETEST_OR_REJECT",
+        "pipeline_result": "STOP_AT_PUF_AUTHENTICATION"
+      }
+    },
+    {
+      "chip_id": "CHIP-PROD-TAMPER-004",
+      "fixture": "chip_04_supplychain_tampered.json",
+      "source_sha256": "33171125113daf38facacfc876e643a0d439369451ef63004c193cc53b1977d0",
+      "expected": {
+        "deployment_decision": "DENIED_AND_INCIDENT_RESPONSE_OPENED"
+      },
+      "rationale": "UNREVIEWED claim from data/chips/chip_04_supplychain_tampered.json expected_results; review against REQ-023/024 and PRJ-002.",
+      "fixture_claims": {
+        "blockchain_result": {
+          "ethereum": "NOT_ANCHORED",
+          "fabric": "NOT_COMMITTED_AS_VERIFIED_PROVENANCE",
+          "local_audit": "TAMPER_EVIDENCE_AND_HASHES_RETAINED_IN_JSON_EVENT_STORE"
+        },
+        "dashboard_result": {
+          "alert_color": "RED",
+          "classification": "PROVENANCE_MISMATCH",
+          "deployment_badge": "QUARANTINED",
+          "overall_status": "SUPPLY_CHAIN_TAMPERED",
+          "risk_level": "CRITICAL"
+        },
+        "deployment_decision": "DENIED_AND_INCIDENT_RESPONSE_OPENED",
+        "pipeline_result": "STOP_AT_DIGITAL_TWIN_OR_SBOM_STAGE"
+      }
+    },
+    {
+      "chip_id": "CHIP-PROD-SUPPLIER-005",
+      "fixture": "chip_05_highrisk_supplier.json",
+      "source_sha256": "fd21e7f8216438d5bf9e848b7b72b417b5a48cac7c810384695a2e5198e93235",
+      "expected": {
+        "deployment_decision": "DO_NOT_DEPLOY_PENDING_LICENSE_AND_HUMAN_REVIEW"
+      },
+      "rationale": "UNREVIEWED claim from data/chips/chip_05_highrisk_supplier.json expected_results; review against REQ-023/024 and PRJ-002.",
+      "fixture_claims": {
+        "blockchain_result": {
+          "ethereum": "NOT_ANCHORED",
+          "fabric": "NOT_COMMITTED_AS_DEPLOYABLE_RECORD",
+          "local_audit": "COMPLIANCE_DECISION_AND_REPORT_HASHES_RETAINED_LOCALLY"
+        },
+        "dashboard_result": {
+          "alert_color": "AMBER",
+          "classification": "TECHNICALLY_CLEAN_SUPPLIER_HIGH_RISK",
+          "deployment_badge": "LICENSE_REQUIRED",
+          "overall_status": "COMPLIANCE_HOLD",
+          "risk_level": "HIGH"
+        },
+        "deployment_decision": "DO_NOT_DEPLOY_PENDING_LICENSE_AND_HUMAN_REVIEW",
+        "pipeline_result": "STOP_AT_SUPPLIER_RISK_OR_COMPLIANCE_ENGINE"
+      }
+    },
+    {
+      "chip_id": "CHIP-PROD-COUNTERFEIT-006",
+      "fixture": "chip_06_counterfeit.json",
+      "source_sha256": "cdf4585681b1043a8048d7d86c60b8e9de8cb9c3de4fb9f1baa78dc343f06cb6",
+      "expected": {
+        "deployment_decision": "REJECTED_PERMANENTLY"
+      },
+      "rationale": "UNREVIEWED claim from data/chips/chip_06_counterfeit.json expected_results; review against REQ-023/024 and PRJ-002.",
+      "fixture_claims": {
+        "dashboard_result": {
+          "alert_color": "RED",
+          "classification": "COUNTERFEIT",
+          "overall_status": "REJECTED",
+          "risk_level": "CRITICAL"
+        },
+        "deployment_decision": "REJECTED_PERMANENTLY",
+        "pipeline_result": "PERMANENT_REJECTION"
+      }
+    },
+    {
+      "chip_id": "CHIP-PROD-SANCTIONED-007",
+      "fixture": "chip_07_sanctioned_manufacturer.json",
+      "source_sha256": "687e36c848829a6553af185763e60e79f5e4add961691bdd6dd80b7a5a1e7804",
+      "expected": {
+        "deployment_decision": "REJECTED_PERMANENTLY"
+      },
+      "rationale": "UNREVIEWED claim from data/chips/chip_07_sanctioned_manufacturer.json expected_results; review against REQ-023/024 and PRJ-002.",
+      "fixture_claims": {
+        "dashboard_result": {
+          "alert_color": "RED",
+          "classification": "SANCTIONED_MANUFACTURER",
+          "overall_status": "REJECTED",
+          "risk_level": "CRITICAL"
+        },
+        "deployment_decision": "REJECTED_PERMANENTLY",
+        "pipeline_result": "PERMANENT_REJECTION"
+      }
+    },
+    {
+      "chip_id": "CHIP-PROD-FAKE-PROVENANCE-008",
+      "fixture": "chip_08_fake_provenance.json",
+      "source_sha256": "d8c264387538ac6f738c31950a4a156d5daf203b153cbf08f12f9e1fe059f297",
+      "expected": {
+        "deployment_decision": "REJECTED_PERMANENTLY"
+      },
+      "rationale": "UNREVIEWED claim from data/chips/chip_08_fake_provenance.json expected_results; review against REQ-023/024 and PRJ-002.",
+      "fixture_claims": {
+        "dashboard_result": {
+          "alert_color": "RED",
+          "classification": "FAKE_PROVENANCE",
+          "overall_status": "REJECTED",
+          "risk_level": "CRITICAL"
+        },
+        "deployment_decision": "REJECTED_PERMANENTLY",
+        "pipeline_result": "PERMANENT_REJECTION"
+      }
+    }
+  ]
+}

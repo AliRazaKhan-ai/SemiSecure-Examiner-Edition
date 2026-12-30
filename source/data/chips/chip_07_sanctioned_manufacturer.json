@@ -1,0 +1,85 @@
+{
+  "chip_id": "CHIP-PROD-SANCTIONED-007",
+  "compliance": {
+    "defense_related": true,
+    "destination_country": "GB",
+    "eccn": "3A090",
+    "end_use": "defense communications accelerator",
+    "end_user_name": "Example Defense Communications Contractor",
+    "end_user_type": "defense contractor",
+    "specially_designed_for_military": true,
+    "subject_to_ear": true,
+    "technical_data_transfer": true,
+    "usml_category": "XI"
+  },
+  "expected_results": {
+    "dashboard_result": {
+      "alert_color": "RED",
+      "classification": "SANCTIONED_MANUFACTURER",
+      "overall_status": "REJECTED",
+      "risk_level": "CRITICAL"
+    },
+    "deployment_decision": "REJECTED_PERMANENTLY",
+    "pipeline_result": "PERMANENT_REJECTION"
+  },
+  "failure_reason": {
+    "description": "The manufacturer is an exact deny-list match and cannot supply controlled critical-infrastructure hardware.",
+    "stage": "RESTRICTED_PARTY_SCREENING",
+    "type": "RESTRICTED_PARTY_AND_SANCTIONED_MANUFACTURER"
+  },
+  "hardware_security": {
+    "opentitan": {
+      "debug_locked": true,
+      "lifecycle_state": "PROD",
+      "otp_integrity": true,
+      "rom_digest_valid": true,
+      "secure_boot": true
+    },
+    "puf": {
+      "authentication_expected": true,
+      "intra_device_hamming_distance": 0.04,
+      "stability_score": 0.96
+    }
+  },
+  "manufacturing": {
+    "chain_of_custody_complete": true,
+    "country_of_origin": "XX",
+    "current_stage": "EXPORT_CONTROL_SCREENING",
+    "design_house": "Restricted Advanced Systems Bureau",
+    "distributor": "Denied Export Trading Corporation",
+    "fabrication_facility": "Denied Semiconductor Entity Plant-3",
+    "lot_id": "LOT-XX-2026-007",
+    "packaging_facility": "Restricted Package Complex",
+    "serial_number": "SN-SANCTIONED-000007",
+    "test_facility": "State Electronics Test Centre",
+    "wafer_id": "WAFER-XX-77007"
+  },
+  "scenario": "SANCTIONED_MANUFACTURER",
+  "simulation_type": "production_terminal_chip_scan",
+  "source": {
+    "component": "terminal",
+    "environment": "development",
+    "operator": "simulation"
+  },
+  "supplier": {
+    "certificate_risk": 0.15,
+    "counterfeit_history": 0.25,
+    "country": "XX",
+    "country_risk": 1.0,
+    "custody_gap_ratio": 0.0,
+    "financial_distress": 0.45,
+    "name": "DEMO DENIED SEMICONDUCTOR ENTITY",
+    "sbom_mismatch_ratio": 0.0,
+    "supplier_id": "SUP-DENIED-007",
+    "threat_intel_score": 1.0
+  },
+  "supply_chain": {
+    "certificate_risk": 0.15,
+    "custody_gap_ratio": 0.0,
+    "digital_twin_match": true,
+    "restricted_party_action": "DENY",
+    "restricted_party_match": true,
+    "sbom_match": true,
+    "sbom_mismatch_ratio": 0.0
+  }
+}

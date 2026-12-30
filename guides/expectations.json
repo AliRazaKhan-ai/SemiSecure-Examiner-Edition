@@ -1,0 +1,90 @@
+[
+  {
+    "chip_id": "CHIP-PROD-GOOD-001",
+    "fixture": "chip_01_good.json",
+    "expected": {
+      "status": "COMPLETED",
+      "deployment_decision": "DEPLOY",
+      "stopped_stage": null
+    },
+    "control": "APPROVED",
+    "rationale": "Eligible only after all controls, sufficient confidence and both receipts."
+  },
+  {
+    "chip_id": "CHIP-PROD-TROJAN-002",
+    "fixture": "chip_02_trojan.json",
+    "expected": {
+      "status": "STOPPED",
+      "deployment_decision": "DENIED_AND_QUARANTINED",
+      "stopped_stage": "HARDWARE_SECURITY"
+    },
+    "control": "chipwhisperer",
+    "rationale": "An anomalous simulated trace blocks deployment before AI."
+  },
+  {
+    "chip_id": "CHIP-PROD-PUF-003",
+    "fixture": "chip_03_puf_unstable.json",
+    "expected": {
+      "status": "STOPPED",
+      "deployment_decision": "HOLD_FOR_RETEST_OR_REJECT",
+      "stopped_stage": "PUF_AUTHENTICATION"
+    },
+    "control": "PUF",
+    "rationale": "An unstable identity requires retest or rejection before hardware checks."
+  },
+  {
+    "chip_id": "CHIP-PROD-TAMPER-004",
+    "fixture": "chip_04_supplychain_tampered.json",
+    "expected": {
+      "status": "STOPPED",
+      "deployment_decision": "DENIED_AND_QUARANTINED",
+      "stopped_stage": "HARDWARE_SECURITY"
+    },
+    "control": "digital_twin",
+    "rationale": "A substituted component must fail the bill of materials comparison."
+  },
+  {
+    "chip_id": "CHIP-PROD-SUPPLIER-005",
+    "fixture": "chip_05_highrisk_supplier.json",
+    "expected": {
+      "status": "MANUAL_REVIEW",
+      "deployment_decision": "DO_NOT_DEPLOY_PENDING_REVIEW",
+      "stopped_stage": "DEPLOYMENT_DECISION"
+    },
+    "control": "HOLD",
+    "rationale": "Incomplete export evidence cannot authorize deployment."
+  },
+  {
+    "chip_id": "CHIP-PROD-COUNTERFEIT-006",
+    "fixture": "chip_06_counterfeit.json",
+    "expected": {
+      "status": "STOPPED",
+      "deployment_decision": "DENIED_AND_QUARANTINED",
+      "stopped_stage": "HARDWARE_SECURITY"
+    },
+    "control": "opentitan",
+    "rationale": "The attested device must match the claimed identity."
+  },
+  {
+    "chip_id": "CHIP-PROD-SANCTIONED-007",
+    "fixture": "chip_07_sanctioned_manufacturer.json",
+    "expected": {
+      "status": "STOPPED",
+      "deployment_decision": "REJECTED_PERMANENTLY",
+      "stopped_stage": "DEPLOYMENT_DECISION"
+    },
+    "control": "DENIED",
+    "rationale": "A restricted manufacturer match requires denial even when recording succeeds."
+  },
+  {
+    "chip_id": "CHIP-PROD-FAKE-PROVENANCE-008",
+    "fixture": "chip_08_fake_provenance.json",
+    "expected": {
+      "status": "MANUAL_REVIEW",
+      "deployment_decision": "DO_NOT_DEPLOY_PENDING_REVIEW",
+      "stopped_stage": "BLOCKCHAIN"
+    },
+    "control": "LICENSE_REQUIRED",
+    "rationale": "An incoming digest mismatch must block deployment independently of outgoing receipts."
+  }
+]

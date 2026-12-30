@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img"><title>Network architecture</title><desc>The browser queries the backend. The backend uses separate interfaces for Fabric and the local Ethereum chain.</desc>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#071528" stroke="none" stroke-width="1.6"/>
+<text x="46" y="37" font-size="18" fill="#5AE2E4" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="697.7373046875001" lengthAdjust="spacingAndGlyphs">SEMISECURE     /     ALI RAZA     /     TOPIC 111                                         ARCHITECTURE     03  /  07</text>
+<text x="44" y="87" font-size="46" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="410.0244140625" lengthAdjust="spacingAndGlyphs">Network architecture</text>
+<text x="46" y="124" font-size="22" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="1006.2851562499999" lengthAdjust="spacingAndGlyphs">The browser queries the backend. The backend uses separate interfaces for Fabric and the local Ethereum chain.</text>
+<rect x="1029" y="60" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1051" y="73" font-size="21" fill="#5AE2E4" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="117.72509765625001" lengthAdjust="spacingAndGlyphs">Implemented</text>
+<polygon points="1231,72 1238,59 1245,72" fill="#FFCA68" stroke="#FFCA68" stroke-width="1" stroke-linejoin="round"/>
+<text x="1254" y="73" font-size="21" fill="#FFCA68" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="88.0810546875" lengthAdjust="spacingAndGlyphs">Simulated</text>
+<polyline points="1402,66 1409,59 1416,66 1409,73 1402,66" fill="none" stroke="#C1ABFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="1425" y="73" font-size="21" fill="#C1ABFF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="82.7080078125" lengthAdjust="spacingAndGlyphs">Proposed</text>
+<polyline points="45,145 1555,145" fill="none" stroke="#27425D" stroke-width="2" stroke-linejoin="round"/>
+<rect x="45" y="175" width="340" height="492" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="64" y="204" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="215.70410156250003" lengthAdjust="spacingAndGlyphs">WINDOWS   /   MANAGEMENT</text>
+<rect x="430" y="175" width="484" height="686" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="449" y="204" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="253.50585937500003" lengthAdjust="spacingAndGlyphs">UBUNTU VM   /   LOCAL ENDPOINTS</text>
+<rect x="1064" y="175" width="491" height="492" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="1083" y="204" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="216.99072265625003" lengthAdjust="spacingAndGlyphs">DOCKER   /   FABRIC NETWORK</text>
+<rect x="65" y="226" width="300" height="99" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="78" y="245.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="100" y="258.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="189.3232421875" lengthAdjust="spacingAndGlyphs">Windows SSH client</text>
+<text x="80" y="283.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="166.91796875" lengthAdjust="spacingAndGlyphs">Administrative access</text>
+<text x="80" y="306.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="167.251953125" lengthAdjust="spacingAndGlyphs">Restricted to the host</text>
+<rect x="454" y="226" width="436" height="99" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="467" y="245.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="489" y="258.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="121.95166015625" lengthAdjust="spacingAndGlyphs">Ubuntu shell</text>
+<text x="469" y="283.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="293.26611328125" lengthAdjust="spacingAndGlyphs">SSH session for project administration</text>
+<text x="469" y="306.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="159.013671875" lengthAdjust="spacingAndGlyphs">and evidence review</text>
+<polyline points="365,275 454,275" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="442.238,280.537 454,275 442.238,269.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="394.814453125" y="262" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="28.371093750000004" lengthAdjust="spacingAndGlyphs">SSH</text>
+<rect x="65" y="375" width="300" height="109" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="78" y="387.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="100" y="400.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="184.8759765625" lengthAdjust="spacingAndGlyphs">Operator boundary</text>
+<text x="80" y="425.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="207.033203125" lengthAdjust="spacingAndGlyphs">Windows hosts VirtualBox.</text>
+<text x="80" y="448.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="194.68505859375" lengthAdjust="spacingAndGlyphs">The browser used for the</text>
+<text x="80" y="471.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="197.71875" lengthAdjust="spacingAndGlyphs">exam runs inside Ubuntu.</text>
+<rect x="65" y="530" width="300" height="109" rx="9" fill="#271F46" stroke="#C1ABFF" stroke-width="1.6" stroke-dasharray="8 6"/>
+<polyline points="77,548.5 84,541.5 91,548.5 84,555.5 77,548.5" fill="none" stroke="#C1ABFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="100" y="555.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="140.88623046875" lengthAdjust="spacingAndGlyphs">Remote access</text>
+<text x="80" y="580.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="215.87451171875" lengthAdjust="spacingAndGlyphs">A TLS gateway and separate</text>
+<text x="80" y="603.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="203.46142578125" lengthAdjust="spacingAndGlyphs">user authentication would</text>
+<text x="80" y="626.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="211.08740234375" lengthAdjust="spacingAndGlyphs">need a deployment review.</text>
+<rect x="454" y="378" width="436" height="83" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="467" y="401.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="489" y="414.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="166.91845703125" lengthAdjust="spacingAndGlyphs">Firefox in Ubuntu</text>
+<text x="469" y="439.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="289.70361328125" lengthAdjust="spacingAndGlyphs">Dashboard and read-only scan details</text>
+<rect x="454" y="517" width="436" height="106" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="467" y="540.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="489" y="553.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="201.384765625" lengthAdjust="spacingAndGlyphs">Native Flask backend</text>
+<text x="469" y="578.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="157.4365234375" lengthAdjust="spacingAndGlyphs">Local HTTP interface</text>
+<text x="469" y="601.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="298.60986328125" lengthAdjust="spacingAndGlyphs">Health, scan queries and ledger checks</text>
+<polyline points="672,461 672,517" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="666.463,505.238 672,517 677.537,505.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="677.537,472.762 672,461 666.463,472.762" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="711.435546875" y="496" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="93.12890625000001" lengthAdjust="spacingAndGlyphs">HTTP / JSON</text>
+<rect x="454" y="725" width="436" height="106" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="467" y="748.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="489" y="761.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="147.25390625" lengthAdjust="spacingAndGlyphs">Anvil JSON-RPC</text>
+<text x="469" y="786.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="210.38232421875" lengthAdjust="spacingAndGlyphs">Native client over loopback</text>
+<text x="469" y="809.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="269.05224609375" lengthAdjust="spacingAndGlyphs">Container client over a local bridge</text>
+<polyline points="672,623 672,725" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="666.463,713.238 672,725 677.537,713.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="677.537,634.762 672,623 666.463,634.762" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="708.0595703125" y="685" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="127.88085937500001" lengthAdjust="spacingAndGlyphs">JSON-RPC / HTTP</text>
+<rect x="1087" y="230" width="445" height="91" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1100" y="257.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1122" y="270.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="95.1669921875" lengthAdjust="spacingAndGlyphs">Org1 peer</text>
+<text x="1102" y="295.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="173.90380859375" lengthAdjust="spacingAndGlyphs">First organisation peer</text>
+<polyline points="890,539 946,539 946,275 1087,275" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1075.24,280.537 1087,275 1075.24,269.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="901.762,533.463 890,539 901.762,544.537" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<rect x="1087" y="362" width="445" height="91" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1100" y="389.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1122" y="402.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="95.1669921875" lengthAdjust="spacingAndGlyphs">Org2 peer</text>
+<text x="1102" y="427.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="196.59619140625" lengthAdjust="spacingAndGlyphs">Second organisation peer</text>
+<polyline points="890,570 982,570 982,407 1087,407" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1075.24,412.537 1087,407 1075.24,401.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="901.762,564.463 890,570 901.762,575.537" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<rect x="1087" y="494" width="445" height="91" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1100" y="521.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1122" y="534.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="75.5810546875" lengthAdjust="spacingAndGlyphs">Orderer</text>
+<text x="1102" y="559.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="216.978515625" lengthAdjust="spacingAndGlyphs">Orders channel transactions</text>
+<polyline points="890,601 1018,601 1018,539 1087,539" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1075.24,544.537 1087,539 1075.24,533.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="901.762,595.463 890,601 901.762,606.537" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="1093" y="620" font-size="21" fill="#5AE2E4" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="205.0166015625" lengthAdjust="spacingAndGlyphs">semiconductor-channel</text>
+<text x="1093" y="645" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="328.046875" lengthAdjust="spacingAndGlyphs">Chaincode v2.0    /    Definition sequence 4</text>
+<text x="944.71875" y="221" font-size="18" fill="#5AE2E4" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="90.56250000000001" lengthAdjust="spacingAndGlyphs">Fabric client</text>
+<text x="950.66015625" y="247" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="78.67968750000001" lengthAdjust="spacingAndGlyphs">TLS / gRPC</text>
+<rect x="1064" y="725" width="491" height="106" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1077" y="748.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1099" y="761.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="244.85791015625" lengthAdjust="spacingAndGlyphs">Docker application access</text>
+<text x="1079" y="786.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="307.599609375" lengthAdjust="spacingAndGlyphs">Configured host gateway route to Anvil.</text>
+<text x="1079" y="809.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="361.5009765625" lengthAdjust="spacingAndGlyphs">The exam dashboard uses the native endpoint.</text>
+<polyline points="890,778 1064,778" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1052.24,783.537 1064,778 1052.24,772.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="901.762,772.463 890,778 901.762,783.537" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="953.13330078125" y="764" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="47.73339843750001" lengthAdjust="spacingAndGlyphs">bridge</text>
+<rect x="45" y="712" width="340" height="138" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="58" y="739.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="80" y="752.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="138.044921875" lengthAdjust="spacingAndGlyphs">Readiness test</text>
+<text x="60" y="777.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="252.20458984375" lengthAdjust="spacingAndGlyphs">An open socket shows a listener.</text>
+<text x="60" y="800.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="254.904296875" lengthAdjust="spacingAndGlyphs">The backend also checks services</text>
+<text x="60" y="823.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="233.86328125" lengthAdjust="spacingAndGlyphs">and storage before admission.</text>
+<polyline points="45,892 1555,892" fill="none" stroke="#27425D" stroke-width="2" stroke-linejoin="round"/>
+<text x="46" y="932" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="1068.287109375" lengthAdjust="spacingAndGlyphs">The peers and orderer share a local network. Keep administrative and blockchain interfaces inside a trusted lab.</text>
+<text x="46" y="972" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="768.39501953125" lengthAdjust="spacingAndGlyphs">EVIDENCE     /     Fabric TLS configuration  •  Phase 22 connectivity  •  December 23 startup and readiness logs</text>
+<text x="1270" y="972" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="113.42187500000001" lengthAdjust="spacingAndGlyphs">PUBLIC EDITION</text>
+</svg>

@@ -1,0 +1,91 @@
+{
+  "chip_id": "CHIP-PROD-FAKE-PROVENANCE-008",
+  "compliance": {
+    "defense_related": false,
+    "destination_country": "AE",
+    "eccn": "5A992",
+    "end_use": "telecommunications core-network validation",
+    "end_user_name": "Example Core Network Operator",
+    "end_user_type": "regulated telecommunications operator",
+    "specially_designed_for_military": false,
+    "subject_to_ear": true,
+    "technical_data_transfer": false
+  },
+  "expected_results": {
+    "dashboard_result": {
+      "alert_color": "RED",
+      "classification": "FAKE_PROVENANCE",
+      "overall_status": "REJECTED",
+      "risk_level": "CRITICAL"
+    },
+    "deployment_decision": "REJECTED_PERMANENTLY",
+    "pipeline_result": "PERMANENT_REJECTION"
+  },
+  "failure_reason": {
+    "description": "Fabric record hash, Ethereum anchor root, signed provenance package and received chip identity are inconsistent.",
+    "stage": "BLOCKCHAIN_PROVENANCE_RECONCILIATION",
+    "type": "BLOCKCHAIN_AND_PROVENANCE_HASH_MISMATCH"
+  },
+  "hardware_security": {
+    "opentitan": {
+      "debug_locked": true,
+      "lifecycle_state": "PROD",
+      "otp_integrity": true,
+      "rom_digest_valid": true,
+      "secure_boot": true
+    },
+    "puf": {
+      "authentication_expected": true,
+      "intra_device_hamming_distance": 0.05,
+      "stability_score": 0.95
+    }
+  },
+  "incoming_provenance": {
+    "chip_id": "CHIP-PROD-FAKE-PROVENANCE-008",
+    "private_data_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "scan_id": "00000000-0000-4000-8000-000000000008",
+    "schema_version": "2.0"
+  },
+  "manufacturing": {
+    "chain_of_custody_complete": false,
+    "country_of_origin": "MY",
+    "current_stage": "BLOCKCHAIN_PROVENANCE_RECONCILIATION",
+    "design_house": "SecureSilicon Design GmbH",
+    "distributor": "Transit Relay Logistics",
+    "fabrication_facility": "TrustedFab Europe-1",
+    "lot_id": "LOT-MY-2026-008",
+    "packaging_facility": "Unverified Repackaging Hub",
+    "serial_number": "SN-PROVENANCE-000008",
+    "test_facility": "Independent Electronics Lab",
+    "wafer_id": "WAFER-DE-88208"
+  },
+  "scenario": "FAKE_BLOCKCHAIN_PROVENANCE",
+  "simulation_type": "production_terminal_chip_scan",
+  "source": {
+    "component": "terminal",
+    "environment": "development",
+    "operator": "simulation"
+  },
+  "supplier": {
+    "certificate_risk": 0.65,
+    "counterfeit_history": 0.45,
+    "country": "MY",
+    "country_risk": 0.45,
+    "custody_gap_ratio": 0.55,
+    "financial_distress": 0.3,
+    "name": "Transit Relay Logistics",
+    "sbom_mismatch_ratio": 0.2,
+    "supplier_id": "DIST-RELAY-008",
+    "threat_intel_score": 0.7
+  },
+  "supply_chain": {
+    "certificate_risk": 0.65,
+    "custody_gap_ratio": 0.55,
+    "digital_twin_match": false,
+    "ethereum_root_hash_match": false,
+    "fabric_record_hash_match": false,
+    "provenance_signature_valid": false,
+    "sbom_match": false,
+    "sbom_mismatch_ratio": 0.2
+  }
+}

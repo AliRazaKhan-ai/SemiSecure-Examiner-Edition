@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img"><title>Security architecture</title><desc>Follow the trust decisions from submitted files to an auditable result. The local machine and its operator remain trusted.</desc>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#071528" stroke="none" stroke-width="1.6"/>
+<text x="46" y="37" font-size="18" fill="#5AE2E4" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="697.7373046875001" lengthAdjust="spacingAndGlyphs">SEMISECURE     /     ALI RAZA     /     TOPIC 111                                         ARCHITECTURE     04  /  07</text>
+<text x="44" y="87" font-size="46" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="397.4013671875" lengthAdjust="spacingAndGlyphs">Security architecture</text>
+<text x="46" y="124" font-size="22" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="1075.765625" lengthAdjust="spacingAndGlyphs">Follow the trust decisions from submitted files to an auditable result. The local machine and its operator remain trusted.</text>
+<rect x="1029" y="60" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1051" y="73" font-size="21" fill="#5AE2E4" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="117.72509765625001" lengthAdjust="spacingAndGlyphs">Implemented</text>
+<polygon points="1231,72 1238,59 1245,72" fill="#FFCA68" stroke="#FFCA68" stroke-width="1" stroke-linejoin="round"/>
+<text x="1254" y="73" font-size="21" fill="#FFCA68" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="88.0810546875" lengthAdjust="spacingAndGlyphs">Simulated</text>
+<polyline points="1402,66 1409,59 1416,66 1409,73 1402,66" fill="none" stroke="#C1ABFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="1425" y="73" font-size="21" fill="#C1ABFF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="82.7080078125" lengthAdjust="spacingAndGlyphs">Proposed</text>
+<polyline points="45,145 1555,145" fill="none" stroke="#27425D" stroke-width="2" stroke-linejoin="round"/>
+<rect x="45" y="174" width="312" height="503" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="64" y="203" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="179.13916015625" lengthAdjust="spacingAndGlyphs">SOURCE   /   VERIFY FIRST</text>
+<rect x="409" y="174" width="705" height="503" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="428" y="203" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="249.26416015625003" lengthAdjust="spacingAndGlyphs">APPLICATION   /   ENFORCE CHECKS</text>
+<rect x="1166" y="174" width="389" height="503" rx="13" fill="#0C2038" stroke="#27425D" stroke-width="1.6"/>
+<text x="1185" y="203" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="224.62744140625003" lengthAdjust="spacingAndGlyphs">LEDGERS   /   LIMIT DISCLOSURE</text>
+<rect x="65" y="230" width="272" height="105" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="78" y="252.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="100" y="265.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="144.3115234375" lengthAdjust="spacingAndGlyphs">Submitted files</text>
+<text x="80" y="290.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="186.1220703125" lengthAdjust="spacingAndGlyphs">Chip JSON, source paths</text>
+<text x="80" y="313.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="135.23583984375" lengthAdjust="spacingAndGlyphs">and artifact bytes</text>
+<rect x="65" y="404" width="272" height="105" rx="9" fill="#352B21" stroke="#FFCA68" stroke-width="1.6"/>
+<polygon points="77,438.5 84,425.5 91,438.5" fill="#FFCA68" stroke="#FFCA68" stroke-width="1" stroke-linejoin="round"/>
+<text x="100" y="439.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="154.58740234375" lengthAdjust="spacingAndGlyphs">Device evidence</text>
+<text x="80" y="464.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="145.90478515625" lengthAdjust="spacingAndGlyphs">Simulated PUF and</text>
+<text x="80" y="487.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="138.40869140625" lengthAdjust="spacingAndGlyphs">HMAC attestation</text>
+<rect x="65" y="549" width="272" height="100" rx="9" fill="#271F46" stroke="#C1ABFF" stroke-width="1.6" stroke-dasharray="8 6"/>
+<polyline points="77,575 84,568 91,575 84,582 77,575" fill="none" stroke="#C1ABFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="100" y="582.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="145.46826171875" lengthAdjust="spacingAndGlyphs">Hardware trust</text>
+<text x="80" y="607.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="191.9853515625" lengthAdjust="spacingAndGlyphs">Independent device keys</text>
+<text x="80" y="630.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="143.64111328125" lengthAdjust="spacingAndGlyphs">and a physical PUF</text>
+<rect x="430" y="230" width="312" height="105" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="443" y="252.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="465" y="265.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="144.52490234375" lengthAdjust="spacingAndGlyphs">Validate inputs</text>
+<text x="445" y="290.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="195.455078125" lengthAdjust="spacingAndGlyphs">Check type, path, file size</text>
+<text x="445" y="313.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="159.2919921875" lengthAdjust="spacingAndGlyphs">and manifest digests</text>
+<rect x="781" y="230" width="312" height="105" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="794" y="252.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="816" y="265.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="164.31298828125" lengthAdjust="spacingAndGlyphs">Bind one identity</text>
+<text x="796" y="290.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="204.20361328125" lengthAdjust="spacingAndGlyphs">Compare PUF, attestation,</text>
+<text x="796" y="313.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="191.38232421875" lengthAdjust="spacingAndGlyphs">manifest and digital twin</text>
+<rect x="430" y="404" width="312" height="105" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="443" y="426.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="465" y="439.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="164.26806640625" lengthAdjust="spacingAndGlyphs">Preserve findings</text>
+<text x="445" y="464.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="217.47021484375" lengthAdjust="spacingAndGlyphs">Save stage, evidence hashes</text>
+<text x="445" y="487.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="189.1279296875" lengthAdjust="spacingAndGlyphs">and the original decision</text>
+<rect x="781" y="404" width="312" height="105" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="794" y="426.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="816" y="439.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="134.30517578125" lengthAdjust="spacingAndGlyphs">Enforce policy</text>
+<text x="796" y="464.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="196.35498046875" lengthAdjust="spacingAndGlyphs">Stop on required failures.</text>
+<text x="796" y="487.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="202.53369140625" lengthAdjust="spacingAndGlyphs">Verify claims and receipts.</text>
+<rect x="430" y="565" width="663" height="84" rx="2" fill="#102B42" stroke="#27425D" stroke-width="1.6"/>
+<polyline points="430,565 1093,565" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="430,649 1093,649" fill="none" stroke="#5AE2E4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="442" y="588" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="464" y="601" font-size="22" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="271.0791015625" lengthAdjust="spacingAndGlyphs">Operator-controlled evidence</text>
+<text x="444" y="630" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="550.58251953125" lengthAdjust="spacingAndGlyphs">Hash-linked events support review. Privileged file access remains a risk.</text>
+<rect x="1186" y="230" width="349" height="105" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1199" y="252.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1221" y="265.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="123.43408203125" lengthAdjust="spacingAndGlyphs">Fabric access</text>
+<text x="1201" y="290.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="191.484375" lengthAdjust="spacingAndGlyphs">Org1 application identity</text>
+<text x="1201" y="313.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="188.82177734375" lengthAdjust="spacingAndGlyphs">and peer TLS certificates</text>
+<rect x="1186" y="404" width="349" height="105" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1199" y="426.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1221" y="439.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="227.484375" lengthAdjust="spacingAndGlyphs">Private and shared data</text>
+<text x="1201" y="464.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="244.9033203125" lengthAdjust="spacingAndGlyphs">Restricted evidence plus shared</text>
+<text x="1201" y="487.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="226.06103515625" lengthAdjust="spacingAndGlyphs">IDs and a salted commitment</text>
+<rect x="1186" y="549" width="349" height="100" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1199" y="569.0" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1221" y="582.0" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="165.32373046875" lengthAdjust="spacingAndGlyphs">Ethereum anchor</text>
+<text x="1201" y="607.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="219.09375" lengthAdjust="spacingAndGlyphs">Check the digest and receipt</text>
+<text x="1201" y="630.0" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="211.18017578125" lengthAdjust="spacingAndGlyphs">against the expected chain.</text>
+<polyline points="337,282 430,282" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="418.238,287.537 430,282 418.238,276.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="742,282 781,282" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="769.238,287.537 781,282 769.238,276.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="337,456 382,456 382,366 930,366 930,335" fill="none" stroke="#FFCA68" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="935.537,346.762 930,335 924.463,346.762" fill="#FFCA68" stroke="#FFCA68" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1030,335 1030,404" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1024.46,392.238 1030,404 1035.54,392.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="781,456 742,456" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="753.762,450.463 742,456 753.762,461.537" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="586,509 586,565" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="580.463,553.238 586,565 591.537,553.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1093,455 1140,455 1140,282 1186,282" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1174.24,287.537 1186,282 1174.24,276.463" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="1104.76,449.463 1093,455 1104.76,460.537" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1360,335 1360,404" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1354.46,392.238 1360,404 1365.54,392.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1360,509 1360,549" fill="none" stroke="#8BB8D4" stroke-width="2.6" stroke-linejoin="round"/>
+<polygon points="1354.46,537.238 1360,549 1365.54,537.238" fill="#8BB8D4" stroke="#8BB8D4" stroke-width="1" stroke-linejoin="round"/>
+<text x="1410.27587890625" y="535" font-size="18" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="81.44824218750001" lengthAdjust="spacingAndGlyphs">digest only</text>
+<rect x="45" y="735" width="466" height="117" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="58" y="751.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="80" y="764.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="147.568359375" lengthAdjust="spacingAndGlyphs">Trust limitation</text>
+<text x="60" y="789.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="361.02783203125" lengthAdjust="spacingAndGlyphs">Exam mode filters records by acceptance time.</text>
+<text x="60" y="812.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="347.61279296875" lengthAdjust="spacingAndGlyphs">A user who opens the full history can still see</text>
+<text x="60" y="835.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="127.173828125" lengthAdjust="spacingAndGlyphs">previous results.</text>
+<rect x="545" y="735" width="465" height="117" rx="9" fill="#271F46" stroke="#C1ABFF" stroke-width="1.6" stroke-dasharray="8 6"/>
+<polyline points="557,757.5 564,750.5 571,757.5 564,764.5 557,757.5" fill="none" stroke="#C1ABFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="580" y="764.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="183.40478515625" lengthAdjust="spacingAndGlyphs">Identity operations</text>
+<text x="560" y="789.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="321.0703125" lengthAdjust="spacingAndGlyphs">Independent approval, key rotation and a</text>
+<text x="560" y="812.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="333.576171875" lengthAdjust="spacingAndGlyphs">tested certificate-revocation procedure are</text>
+<text x="560" y="835.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="199.3330078125" lengthAdjust="spacingAndGlyphs">production requirements.</text>
+<rect x="1044" y="735" width="511" height="117" rx="9" fill="#0D3044" stroke="#5AE2E4" stroke-width="1.6"/>
+<rect x="1057" y="751.5" width="12" height="12" rx="2" fill="#5AE2E4" stroke="none" stroke-width="1.6"/>
+<text x="1079" y="764.5" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="215.580078125" lengthAdjust="spacingAndGlyphs">Observed hold   /   008</text>
+<text x="1059" y="789.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="414.6787109375" lengthAdjust="spacingAndGlyphs">A false incoming digest stopped the case even though</text>
+<text x="1059" y="812.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="372.689453125" lengthAdjust="spacingAndGlyphs">the system recorded the finding. A receipt alone</text>
+<text x="1059" y="835.5" font-size="19" fill="#B8CAE0" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="400" textLength="278.68212890625" lengthAdjust="spacingAndGlyphs">cannot establish that a claim is true.</text>
+<polyline points="45,892 1555,892" fill="none" stroke="#27425D" stroke-width="2" stroke-linejoin="round"/>
+<text x="46" y="932" font-size="23" fill="#F0F6FF" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="1346.21875" lengthAdjust="spacingAndGlyphs">A software decision depends on the evidence and policy together. Neither local hashes nor a blockchain can establish physical identity alone.</text>
+<text x="46" y="972" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="777.3349609375" lengthAdjust="spacingAndGlyphs">EVIDENCE     /     Phases 4, 5 and 7  •  Application identity switch  •  Chip 008 incoming provenance comparison</text>
+<text x="1270" y="972" font-size="17" fill="#8EA9C6" font-family="Calibri, Carlito, Arial, sans-serif" font-weight="700" textLength="113.42187500000001" lengthAdjust="spacingAndGlyphs">PUBLIC EDITION</text>
+</svg>

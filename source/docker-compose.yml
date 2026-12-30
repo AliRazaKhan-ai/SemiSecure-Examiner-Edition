@@ -1,0 +1,50 @@
+name: semisecure_source
+
+services:
+  semisecure:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: semisecure:source-local
+    pull_policy: never
+    container_name: semisecure
+    # The image creates /app/runtime as uid 10001, but the bind mounts below
+    # replace data, runtime and evidence with host directories owned by the
+    # developer. Running as that uid lets the container write them without
+    # loosening permissions on the host, and without running as root.
+    user: "${UID:-1000}:${GID:-1000}"
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5001:5000"
+    env_file:
+      - path: .env
+        required: true
+    environment:
+      SEMISURE_ENV: development
+      FABRIC_CFG_PATH: /opt/fabric/config
+      PATH: /opt/fabric/bin:/usr/local/bin:/usr/bin:/bin
+      # By hostname, not localhost: inside a container localhost is the container.
+      SEMISURE_FABRIC_PEER_ADDRESS: peer0.org1.example.com:7051
+      SEMISURE_FABRIC_ORDERER_ADDRESS: orderer.example.com:7050
+      SEMISURE_FABRIC_PEER_BINARY: /opt/fabric/bin/peer
+      SEMISURE_FABRIC_MSP_CONFIG_PATH: /opt/fabric/application-msp
+      SEMISURE_FABRIC_PEER_TLS_ROOT_CERT: /opt/fabric/organizations/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt
+      SEMISURE_FABRIC_ORDERER_TLS_ROOT_CERT: /opt/fabric/organizations/ordererOrganizations/example.com/orderers/orderer.example.com/msp/tlscacerts/tlsca.example.com-cert.pem
+      SEMISURE_FABRIC_ENDORSERS: '[{"address":"peer0.org1.example.com:7051","tls_root_cert":"/opt/fabric/organizations/peerOrganizations/org1.example.com/peers/peer0.org1.example.com/tls/ca.crt"},{"address":"peer0.org2.example.com:9051","tls_root_cert":"/opt/fabric/organizations/peerOrganizations/org2.example.com/peers/peer0.org2.example.com/tls/ca.crt"}]'
+      SEMISURE_ETHEREUM_RPC_URL: http://host.docker.internal:8545
+    volumes:
+      - ./data:/app/data
+      - ./runtime:/app/runtime
+      - ./evidence:/app/evidence
+      - ./blockchain/fabric/identities/org1-approved/semisecure-app-org1/msp:/opt/fabric/application-msp:ro
+      - ${HOME}/hyperledger/fabric-samples/bin:/opt/fabric/bin:ro
+      - ${HOME}/hyperledger/fabric-samples/config:/opt/fabric/config:ro
+      - ${HOME}/hyperledger/fabric-samples/test-network/organizations:/opt/fabric/organizations:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    networks:
+      - fabric_test
+
+networks:
+  fabric_test:
+    external: true

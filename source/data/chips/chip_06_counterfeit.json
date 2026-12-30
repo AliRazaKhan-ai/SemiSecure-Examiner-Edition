@@ -1,0 +1,84 @@
+{
+  "chip_id": "CHIP-PROD-COUNTERFEIT-006",
+  "compliance": {
+    "defense_related": false,
+    "destination_country": "DE",
+    "eccn": "EAR99",
+    "end_use": "critical-infrastructure receiving inspection",
+    "end_user_name": "European Critical Infrastructure Authority",
+    "end_user_type": "regulated infrastructure operator",
+    "specially_designed_for_military": false,
+    "subject_to_ear": true,
+    "technical_data_transfer": false
+  },
+  "expected_results": {
+    "dashboard_result": {
+      "alert_color": "RED",
+      "classification": "COUNTERFEIT",
+      "overall_status": "REJECTED",
+      "risk_level": "CRITICAL"
+    },
+    "deployment_decision": "REJECTED_PERMANENTLY",
+    "pipeline_result": "PERMANENT_REJECTION"
+  },
+  "failure_reason": {
+    "description": "Manufacturer certificate, serial number, package marking and digital-twin identity do not match.",
+    "stage": "COUNTERFEIT_AND_CERTIFICATE_VERIFICATION",
+    "type": "COUNTERFEIT_CERTIFICATE_AND_IDENTITY"
+  },
+  "hardware_security": {
+    "opentitan": {
+      "debug_locked": true,
+      "lifecycle_state": "PROD",
+      "otp_integrity": true,
+      "rom_digest_valid": true,
+      "secure_boot": true
+    },
+    "puf": {
+      "authentication_expected": true,
+      "intra_device_hamming_distance": 0.08,
+      "stability_score": 0.92
+    }
+  },
+  "manufacturing": {
+    "chain_of_custody_complete": false,
+    "country_of_origin": "UNKNOWN",
+    "current_stage": "RECEIVING_INSPECTION",
+    "design_house": "Claimed SecureSilicon Design GmbH",
+    "distributor": "Grey Market Components Broker",
+    "fabrication_facility": "Unverified Foundry",
+    "lot_id": "LOT-FAKE-2026-006",
+    "packaging_facility": "Unregistered Package House",
+    "serial_number": "SN-COUNTERFEIT-000006",
+    "test_facility": "Unknown Test Facility",
+    "wafer_id": "WAFER-UNVERIFIED-006"
+  },
+  "scenario": "COUNTERFEIT_CHIP",
+  "simulation_type": "production_terminal_chip_scan",
+  "source": {
+    "component": "terminal",
+    "environment": "development",
+    "operator": "simulation"
+  },
+  "supplier": {
+    "certificate_risk": 1.0,
+    "counterfeit_history": 1.0,
+    "country": "UNKNOWN",
+    "country_risk": 0.95,
+    "custody_gap_ratio": 0.85,
+    "financial_distress": 0.55,
+    "name": "Grey Market Components Broker",
+    "sbom_mismatch_ratio": 0.75,
+    "supplier_id": "SUP-UNVERIFIED-006",
+    "threat_intel_score": 0.92
+  },
+  "supply_chain": {
+    "certificate_risk": 1.0,
+    "custody_gap_ratio": 0.85,
+    "digital_twin_match": false,
+    "manufacturer_certificate_valid": false,
+    "sbom_match": false,
+    "sbom_mismatch_ratio": 0.75,
+    "serial_number_registered": false
+  }
+}

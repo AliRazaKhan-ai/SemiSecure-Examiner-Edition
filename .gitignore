@@ -1,0 +1,18 @@
+# Keep the installed lab and personal files out of this snapshot.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.log
+__pycache__/
+.venv/
+venv/
+/state/
+.anvil-runtime/
+pending.json
+reviewed.json
+SemiSecure-Ubuntu-Lab/
+*.zip
+!download/SemiSecure-Ubuntu-Lab.zip

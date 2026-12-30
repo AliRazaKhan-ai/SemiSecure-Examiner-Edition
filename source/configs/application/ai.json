@@ -1,0 +1,24 @@
+{
+  "ai": {
+    "fail_closed": true,
+    "normalizer_path": "models/manifests/feature_normalizer.json",
+    "pytorch": {
+      "latent_dim": 8,
+      "model_path": "models/pytorch/anomaly_autoencoder.pt"
+    },
+    "risk_engine": {
+      "model_path": "models/sklearn/risk_engine.joblib"
+    },
+    "schema_version": "2.1",
+    "sequence_length": 256,
+    "tensorflow": {
+      "labels": [
+        "CLEAN",
+        "TROJAN",
+        "TAMPERED"
+      ],
+      "min_confidence": 0.6,
+      "model_path": "models/tensorflow/trojan_cnn.keras"
+    }
+  }
+}
